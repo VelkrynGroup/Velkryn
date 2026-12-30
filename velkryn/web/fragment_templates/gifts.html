@@ -1,0 +1,12 @@
+<h1 class="title">Gifts</h1>
+<p class="muted">Pick a gift and send it to a friend or to yourself. Paid in Stars from your balance.</p>
+<form class="filters" method="get" action="/gifts">
+  <input type="search" name="q" value="{{q}}" placeholder="Search gifts" maxlength="40" autocomplete="off">
+  <select name="filter"><option value="all"{{f_all}}>All</option><option value="avail"{{f_avail}}>Available</option><option value="limited"{{f_limited}}>Limited</option><option value="premium"{{f_premium}}>Premium</option><option value="upgrade"{{f_upgrade}}>Upgradable</option></select>
+  <select name="sort"><option value="default"{{s_def}}>Default</option><option value="price_asc"{{s_pa}}>Price: low to high</option><option value="price_desc"{{s_pd}}>Price: high to low</option><option value="az"{{s_az}}>A-Z</option></select>
+  <select name="per"><option value="12"{{p12}}>12 per page</option><option value="24"{{p24}}>24 per page</option><option value="48"{{p48}}>48 per page</option><option value="96"{{p96}}>96 per page</option></select>
+  <button class="btn" type="submit">Show</button>
+</form>
+<p class="muted small">{{total}} gifts</p>
+<div class="ggrid">{{cards}}</div>
+{{pager}}

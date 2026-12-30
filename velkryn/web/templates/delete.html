@@ -1,0 +1,33 @@
+<h1>Delete your account</h1>
+<p class="muted">We're sorry to see you go.</p>
+
+<div class="warnbox">
+  <h2>This action is irreversible</h2>
+  <ul>
+    <li>Your account, profile and username will be deleted.</li>
+    <li>You'll lose all your contacts and your chat history.</li>
+    <li>Your API applications will be removed and their credentials stop working.</li>
+    <li>Your phone number will be released and can be registered again as a new account.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <div id="del-msg" class="msg"></div>
+  <form id="del-form" autocomplete="off" novalidate>
+    <div class="field">
+      <label for="reason">Why are you leaving? (optional)</label>
+      <textarea id="reason" name="reason" maxlength="256"></textarea>
+    </div>
+    <button class="btn danger" type="submit">Send confirmation code</button>
+  </form>
+
+  <form id="del-confirm" class="hidden" autocomplete="off" novalidate>
+    <p class="muted">To confirm, enter the 11-character code we've sent to your {{brand}} app (for example <code>wEbpFWCNSMY</code>). Letters are case-sensitive.</p>
+    <div class="field">
+      <label for="del-code">Confirmation code</label>
+      <input id="del-code" class="code-input code-input-sm" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="11" minlength="11" placeholder="wEbpFWCNSMY" required>
+    </div>
+    <button class="btn danger" type="submit">Delete my account</button>
+    <p class="center muted m-t16"><button type="button" class="linkbtn" id="del-cancel">Cancel</button></p>
+  </form>
+</div>

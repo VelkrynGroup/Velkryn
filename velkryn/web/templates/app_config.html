@@ -1,0 +1,32 @@
+<h1>App configuration</h1>
+<div class="card" data-api-id="{{api_id}}">
+  <div class="kv"><div class="k">App api_id:</div><div class="v"><input type="text" readonly value="{{api_id}}" id="api_id"><button class="btn ghost small" data-copy="#api_id" type="button">Copy</button></div></div>
+  <div class="kv"><div class="k">App api_hash:</div><div class="v"><input type="text" readonly value="{{api_hash}}" id="api_hash"><button class="btn ghost small" data-copy="#api_hash" type="button">Copy</button></div></div>
+  <div class="kv"><div class="k">Created:</div><div class="v muted">{{created}}</div></div>
+  <div class="kv"><div class="k">Status:</div><div class="v">{{status}}</div></div>
+  <p class="muted m-t6">Keep the <b>api_hash</b> secret: anyone who knows it can act as your application.</p>
+</div>
+
+<h2>Edit application</h2>
+<div class="card">
+  <div class="msg" id="app-msg"></div>
+  <form id="app-save" autocomplete="off" novalidate>
+    <input type="hidden" name="api_id" value="{{api_id}}">
+    {{form_fields}}
+    <button class="btn" type="submit">Save changes</button>
+  </form>
+</div>
+
+<h2>Available MTProto servers</h2>
+<div class="card">
+  <table class="servers">
+    <tr><td>Server</td><td><span class="mono">{{host}}:{{port}}</span></td></tr>
+    <tr><td>DC</td><td>{{dc}}</td></tr>
+    <tr><td>Public key</td><td>{{pubkey_block}}</td></tr>
+  </table>
+</div>
+
+<h2>Disclaimer</h2>
+<div class="card">
+  <p class="muted m-0">Use these credentials only for your own client. Do not publish the api_hash, do not use it to send spam or to disturb other users, and do not share it between unrelated applications. Credentials of applications that abuse the service can be blocked without notice.</p>
+</div>

@@ -1,0 +1,10 @@
+<form class="card ajax" data-api="/api/username/buy" data-confirm="Buy @{{username}} for {{price}} Stars?">
+  <h2 class="h2">Buy @{{username}}</h2>
+  {{warn}}
+  <p class="muted">Where should the username go?</p>
+  <div class="opts">{{options}}</div>
+  <p class="muted small">If the account or chat already has a username, it will be replaced.</p>
+  <input type="hidden" name="username" value="{{username}}">
+  <div class="msg"></div>
+  <div class="buyrow"><span>Your balance: {{balance}}</span><button class="btn" type="submit"{{disabled}}>Buy for {{price_html}}</button></div>
+</form>

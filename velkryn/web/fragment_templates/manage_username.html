@@ -1,0 +1,9 @@
+<form class="card ajax" data-api="/api/username/assign">
+  <h2 class="h2">Your username</h2>
+  <p class="muted">Status: {{state}}.</p>
+  <div class="opts">{{options}}</div>
+  <input type="hidden" name="username" value="{{username}}">
+  <input type="hidden" name="action" value="assign">
+  <div class="msg"></div>
+  <div class="buyrow"><button class="btn" type="submit">Assign</button><button class="btn ghost" type="button" data-unassign>Remove from current place</button></div>
+</form>

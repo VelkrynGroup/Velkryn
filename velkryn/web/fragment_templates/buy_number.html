@@ -1,0 +1,8 @@
+<form class="card ajax" data-api="/api/number/buy" data-confirm="Buy this number for {{price}} Stars?">
+  <h2 class="h2">Buy this number</h2>
+  {{warn}}
+  <p class="muted">After the purchase, open the app, choose "Log in" and enter the number. The confirmation code will appear on this page instead of an SMS.</p>
+  <input type="hidden" name="number" value="{{number}}">
+  <div class="msg"></div>
+  <div class="buyrow"><span>Your balance: {{balance}}</span><button class="btn" type="submit"{{disabled}}>Buy for {{price_html}}</button></div>
+</form>

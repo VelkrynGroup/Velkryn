@@ -1,0 +1,23 @@
+<div class="field">
+  <label for="title">App title</label>
+  <input id="title" name="title" type="text" maxlength="64" value="{{title}}" required>
+  <div class="hint">Your application's name, up to 64 characters.</div>
+</div>
+<div class="field">
+  <label for="short_name">Short name</label>
+  <input id="short_name" name="short_name" type="text" maxlength="32" value="{{short_name}}" required>
+  <div class="hint">Letters and digits only, 5 to 32 characters. Used in the app's links.</div>
+</div>
+<div class="field">
+  <label for="url">URL</label>
+  <input id="url" name="url" type="url" maxlength="256" value="{{url}}" placeholder="https://">
+</div>
+<div class="field">
+  <label>Platform</label>
+  <div class="radios">{{platforms}}</div>
+</div>
+<div class="field">
+  <label for="desc">Description</label>
+  <textarea id="desc" name="desc" maxlength="512">{{desc}}</textarea>
+  <div class="hint">Anything you'd like to tell about the application (optional).</div>
+</div>

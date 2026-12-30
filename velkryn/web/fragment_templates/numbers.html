@@ -1,0 +1,11 @@
+<h1 class="title">Anonymous numbers</h1>
+<p class="muted">+888 numbers that are not tied to a SIM card. Buy one with Stars and assign it to your account: it is shown in your profile and people can find you by it. Login still uses your own phone number.</p>
+<form class="filters" method="get" action="/numbers">
+  <input type="search" name="q" value="{{q}}" placeholder="Digits, e.g. 888 77" maxlength="14" inputmode="numeric" autocomplete="off">
+  <select name="filter"><option value="sale"{{f_sale}}>On sale</option><option value="sold"{{f_sold}}>Sold</option><option value="all"{{f_all}}>All</option></select>
+  <select name="sort"><option value="new"{{s_new}}>Newest</option><option value="price_asc"{{s_pa}}>Price: low to high</option><option value="price_desc"{{s_pd}}>Price: high to low</option><option value="az"{{s_az}}>By number</option></select>
+  <button class="btn" type="submit">Search</button>
+</form>
+<p class="muted small">{{total}} found</p>
+{{rows}}
+{{pager}}

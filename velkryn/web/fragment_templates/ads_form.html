@@ -1,0 +1,22 @@
+<form class="card ajax" data-api="/api/ads/create" data-confirm="Create this ad and pay with Stars?" data-p-all="{{p_all}}" data-p-one="{{p_one}}" data-p-peer="{{p_peer}}">
+  <h2 class="h2">Create an ad</h2>
+  <div class="opts"><label class="opt"><input type="radio" name="kind" value="message" checked> Sponsored message</label>
+  <label class="opt"><input type="radio" name="kind" value="peer"> Promotion in search</label></div>
+  <div class="field"><label for="ad-title">Title</label><input id="ad-title" name="title" type="text" maxlength="48" placeholder="Title"></div>
+  <div data-for="message">
+    <div class="field"><label for="ad-text">Text</label><textarea id="ad-text" name="text" maxlength="160" rows="3" placeholder="Up to 160 characters"></textarea></div>
+    <div class="field"><label for="ad-url">Link</label><input id="ad-url" name="url" type="text" maxlength="256" placeholder="https://"></div>
+    <div class="field"><label for="ad-button">Button text</label><input id="ad-button" name="button" type="text" maxlength="20" placeholder="Open"></div>
+    <div class="opts"><label class="opt"><input type="radio" name="audience" value="all" checked> Every channel</label>
+    <label class="opt"><input type="radio" name="audience" value="one"> One channel</label></div>
+    <div class="field hidden" id="ad-channel-f"><label for="ad-channel">Channel</label><input id="ad-channel" name="channel" type="text" maxlength="40" placeholder="@channel"></div>
+  </div>
+  <div data-for="peer" class="hidden">
+    <div class="field"><label for="ad-peer">What to promote</label><input id="ad-peer" name="peer" type="text" maxlength="40" placeholder="@your_channel, @your_bot or your own @username"></div>
+    <div class="field"><label for="ad-kw">Keyword (optional)</label><input id="ad-kw" name="keyword" type="text" maxlength="32" placeholder="Show only when this is searched"></div>
+  </div>
+  <div class="field"><label for="ad-days">Duration</label><select id="ad-days" name="days">{{days}}</select></div>
+  <p class="muted small">{{note}}</p>
+  <div class="msg"></div>
+  <div class="buyrow"><span>Your balance: {{balance}}</span><button class="btn" type="submit">Pay <span data-total>0</span><span class="star">&#9733;</span></button></div>
+</form>

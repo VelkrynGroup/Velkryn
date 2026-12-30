@@ -1,0 +1,30 @@
+<div class="narrow">
+  <h1 class="title center">Log in to {{brand}}</h1>
+  <p class="muted center" id="login-lead">Enter your phone number in international format.</p>
+  <div class="card">
+    <div id="login-msg" class="msg"></div>
+    <noscript><div class="msg err show">JavaScript is required to log in.</div></noscript>
+    <form id="phone-form" autocomplete="on" novalidate>
+      <div class="field"><label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123 45 67" autofocus required></div>
+      <button class="btn block" type="submit">Next</button>
+    </form>
+    <form id="code-form" class="hidden" autocomplete="off" novalidate>
+      <p class="muted">We sent a confirmation code to your app (a message from the Telegram service account). Enter it here.</p>
+      <div class="field"><label for="code">Confirmation code</label>
+      <input id="code" name="code" class="codeinput" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" required></div>
+      <label class="check"><input type="checkbox" id="remember" checked> Keep me logged in</label>
+      <button class="btn block" type="submit">Log in</button>
+      <p class="center"><button type="button" class="linkbtn" id="back-btn">Use a different number</button></p>
+    </form>
+    <form id="pw-form" class="hidden" autocomplete="off" novalidate>
+      <p class="muted">Your account has two-step verification. Enter your cloud password.</p>
+      <div class="field"><label for="pw">Cloud password</label>
+      <input id="pw" name="pw" type="password" autocomplete="current-password" maxlength="512" required>
+      <p class="muted hidden" id="pw-hint"></p></div>
+      <label class="check"><input type="checkbox" id="remember-pw" checked> Keep me logged in</label>
+      <button class="btn block" type="submit">Log in</button>
+      <p class="center"><button type="button" class="linkbtn" id="pw-back-btn">Use a different number</button></p>
+    </form>
+  </div>
+</div>

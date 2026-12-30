@@ -1,0 +1,16 @@
+venv
+**/__pycache__
+.**/
+!.github/
+data/secrets/
+
+!.gitignore
+
+node_modules/
+package-lock.json
+package.json
+
+*.session
+*.bak
+data/
+data/*.db

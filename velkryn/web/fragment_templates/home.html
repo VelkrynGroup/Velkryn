@@ -1,0 +1,23 @@
+<section class="hero">
+  <div class="hero-in">
+    <h1>{{brand}}</h1>
+    <p class="lead">The marketplace for collectible usernames, anonymous numbers, gifts and ads. Everything is bought with Stars straight from your account.</p>
+    <div class="cta"><a class="btn" href="/usernames">Browse usernames</a><a class="btn ghost" href="/numbers">Anonymous numbers</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 64 64" width="200" height="200"><circle cx="32" cy="32" r="30" fill="#1DF13B"/><path d="M15 32 49 15 41 50 31 39Z" fill="#000"/></svg>
+  </div>
+</section>
+
+<section class="grid3">
+  <a class="feat" href="/usernames"><b>Usernames</b><span>{{n_users}} on sale</span><p>Short and rare @usernames. Assign them to your profile or channel.</p></a>
+  <a class="feat" href="/numbers"><b>Numbers</b><span>{{n_nums}} on sale</span><p>+888 anonymous numbers. Show a number that is not tied to a SIM in your profile.</p></a>
+  <a class="feat" href="/gifts"><b>Gifts</b><span>and Premium</span><p>Send a gift or Premium to a friend or to yourself.</p></a>
+  <a class="feat" href="/ads"><b>Ads</b><span>from 1 day</span><p>Sponsored messages in channels and promotion in search.</p></a>
+</section>
+
+<div class="cols">
+  <section><div class="h-row"><h2 class="h2">Latest usernames</h2><a class="more" href="/usernames">All &rarr;</a></div>{{usernames}}</section>
+  <section><div class="h-row"><h2 class="h2">Latest numbers</h2><a class="more" href="/numbers">All &rarr;</a></div>{{numbers}}</section>
+</div>
+<section><div class="h-row"><h2 class="h2">Gifts</h2><a class="more" href="/gifts">All &rarr;</a></div><div class="ggrid">{{gifts}}</div></section>

@@ -1,0 +1,12 @@
+<div class="acc-head">
+  <div><h1 class="title">{{uname}}</h1><p class="muted">Your Stars balance is shared with the app (Settings &rarr; My Stars).</p></div>
+  <div class="bigprice">{{balance}}</div>
+</div>
+{{note}}
+<div class="cols">
+  <section><h2 class="h2">My usernames</h2>{{usernames}}</section>
+  <section><h2 class="h2">My numbers</h2>{{numbers}}</section>
+</div>
+<section><h2 class="h2">My ads</h2>{{ads}}</section>
+<section><h2 class="h2">Transactions</h2>{{txs}}</section>
+<form class="ajax inline-end" data-api="/auth/logout"><button class="btn ghost" type="submit">Log out</button></form>

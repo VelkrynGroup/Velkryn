@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf" content="{{csrf}}">
+<meta name="robots" content="noindex">
+<title>{{title}} - {{brand}} Core</title>
+<link rel="icon" href="/static/logo.png?v=3" type="image/png">
+<link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/"><img class="logo" src="/static/logo.png?v=3" alt="">{{brand}}<small>Core</small></a>
+</div></header>
+<main class="{{main_class}}">
+{{nav}}
+{{content}}
+</main>
+<footer>{{brand}} &middot; API development tools</footer>
+<noscript><style>.need-js{display:none}</style></noscript>
+<script src="/static/app.js?v=3"></script>
+</body>
+</html>

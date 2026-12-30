@@ -1,0 +1,8 @@
+<form class="card ajax" data-api="/api/number/assign">
+  <h2 class="h2">This number is yours</h2>
+  <p class="muted">Status: {{state}}.<br>Assign shows {{pretty}} in your profile and lets people find you by it. Your own phone number stays the one you log in to the app and this site with.</p>
+  <input type="hidden" name="number" value="{{number}}">
+  <input type="hidden" name="action" value="assign">
+  <div class="msg"></div>
+  <div class="buyrow"><button class="btn" type="submit">Assign</button><button class="btn ghost" type="button" data-unassign>Remove from account</button></div>
+</form>

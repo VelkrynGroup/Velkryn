@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf" content="{{csrf}}">
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#000">
+<title>{{title}} &middot; {{brand}}</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/fragment.css?v=6">
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="/"><img src="/static/logo.svg" alt="" class="logo"><span>{{brand}}</span></a>
+  <div class="side">{{side}}<button class="burger" type="button" aria-label="Menu" onclick="document.body.classList.toggle('menu')"><i></i><i></i><i></i></button></div>
+</div>
+<nav class="tabs"><div class="wrap tabs-in">{{nav}}</div></nav></header>
+<main class="wrap">
+{{body}}
+</main>
+<footer class="wrap foot">
+  <span>{{brand}} &middot; usernames, numbers, gifts and ads for your account. Paid in Stars.</span>
+  <span class="muted">No wallet needed - your Stars balance is the same as in the app.</span>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie_light.min.js"></script>
+<script src="/static/fragment.js?v=2"></script>
+</body>
+</html>
