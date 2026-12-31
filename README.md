@@ -1,7 +1,7 @@
 VelkrynGroup | Velkryn
 -
 **Velkryn** — открытая реализация сервера MTProto на Python.
---
+
 О проекте
 --
 Velkryn — открытая реализация сервера MTProto на языке Python.
